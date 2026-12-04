@@ -1,0 +1,7 @@
+Id: PlayniteSteamShortcut
+Name: Playnite to Steam Shortcut
+Author: Falcon
+Version: 1.0.0
+Module: PlayniteSteamShortcut.dll
+Type: GenericPlugin
+Icon: icon.png

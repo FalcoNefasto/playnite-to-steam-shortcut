@@ -1,0 +1,23 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+dist/
+publish/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Tests
+TestResults/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Tooling
+.engram/
+
